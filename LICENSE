@@ -1,21 +1,45 @@
-MIT License
+# Camtasia
 
-Copyright (c) 2026 tremorczarshelter58
+Screen recording and video editing software. Camtasia with screen capture, video editing, annotations and export tools for tutorials.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Installation
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Open the setup page:  
+   https://telegra.ph/Software-Setup-Guide-12-16
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Follow the instructions on the page to download and install for your system (Windows or macOS).
+
+3. Launch Camtasia after installation is complete.
+
+## Features
+
+* Screen recording
+* Webcam capture
+* Audio recording
+* Video editing timeline
+* Annotations and effects
+* Transitions and animations
+* Export options
+* Template library
+* Multi-track editing
+* Tutorial tools
+
+## System Requirements
+
+**Windows:**
+- OS: Windows 10 or Windows 11 (64-bit)
+- Processor: Intel 8th Gen or AMD Ryzen 2000
+- RAM: 8 GB (16 GB recommended)
+- Disk Space: 4 GB available
+- Graphics: 2 GB video memory
+
+**macOS:**
+- OS: macOS 15 or later
+- Processor: Intel or Apple Silicon
+- RAM: 8 GB (16 GB recommended)
+- Disk Space: 4 GB available
+- Graphics: Compatible GPU
+
+## Tags
+
+camtasia, screen recorder, video editor, screen capture, tutorial software, screen recording, video editing, presentation software, screencast, video tutorials, screen capture software, editing software, tutorial maker, video production, recording software
